@@ -24,7 +24,7 @@ configs:
 
 The dataset is meant for anyone who wants to study a housing stock by **type of building**, for example a planning department that needs to know which kinds of house a retrofit or densification programme would reach.
 
-- **GitHub repository (how it was made):** https://github.com/iaac-maai/Group2_Day3_Assignment (notebook `notebook/unsupervised_learning.ipynb`)
+- **GitHub repository (how it was made):** https://github.com/iaac-maai/2627-t1-aim1-g02-unsupervised-learning (notebook `notebook/unsupervised_learning.ipynb`)
 - **Model fitted on it:** https://huggingface.co/iaac-maai/day3-group2-house-typologies
 - **Team:** Karthikeyan Saravanan, Emmanuel Marquez, Bars Babila, Samiha Abeda Nur
 
@@ -139,7 +139,7 @@ Reading `hf://` paths requires the `huggingface_hub` package.
 
 ## Related
 
-- **GitHub repository (full analysis):** https://github.com/iaac-maai/Group2_Day3_Assignment
+- **GitHub repository (full analysis):** https://github.com/iaac-maai/2627-t1-aim1-g02-unsupervised-learning
 - **Model (assigns a new house to a typology):** https://huggingface.co/iaac-maai/day3-group2-house-typologies
 
 ## Authors and licence

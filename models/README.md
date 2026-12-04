@@ -18,7 +18,7 @@ datasets:
 
 This model assigns a single-family house to one of **4 physical typologies** based on 8 characteristics of the building and its plot: living area, plot area, bedrooms, bathrooms, floors, construction grade, age and the share of the living space in a basement. It is a scikit-learn pipeline (log10 of the areas + `StandardScaler` + K-Means with k = 4) fitted on 20,555 houses sold in King County (Washington, USA, including Seattle) in 2014–2015. It is meant for a housing or planning department that wants to design different programmes (retrofit, ageing-in-place, gentle densification) for different types of house. It was built as a course assignment for AI Methods I (IAAC MaAI 2026/27).
 
-- **GitHub repository (full analysis):** https://github.com/iaac-maai/Group2_Day3_Assignment
+- **GitHub repository (full analysis):** https://github.com/iaac-maai/2627-t1-aim1-g02-unsupervised-learning
 - **Clustered dataset:** https://huggingface.co/datasets/iaac-maai/day3-group2-king-county-house-typologies
 - **Team:** Karthikeyan Saravanan, Emmanuel Marquez, Bars Babila, Samiha Abeda Nur
 
@@ -139,7 +139,7 @@ print(cluster, CLUSTER_NAMES[cluster])   # 2 Contemporary Compact Homes
 
 ## Reproducibility
 
-The full analysis (data loading, cleaning check, feature engineering, PCA, t-SNE, UMAP, clustering, stability, interpretation and export) is in the GitHub repository: https://github.com/iaac-maai/Group2_Day3_Assignment. Run `notebook/unsupervised_learning.ipynb` with the packages in `requirements.txt`. A fixed `random_state=42` is used everywhere.
+The full analysis (data loading, cleaning check, feature engineering, PCA, t-SNE, UMAP, clustering, stability, interpretation and export) is in the GitHub repository: https://github.com/iaac-maai/2627-t1-aim1-g02-unsupervised-learning. Run `notebook/unsupervised_learning.ipynb` with the packages in `requirements.txt`. A fixed `random_state=42` is used everywhere.
 
 ## Authors and licence
 

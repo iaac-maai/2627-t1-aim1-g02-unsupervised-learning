@@ -14,7 +14,7 @@ A county housing or planning department designing programmes for the existing ho
 | | |
 |---|---|
 | **Name** | House Sales in King County, USA |
-| **Source** | [Kaggle: harlfoxem/housesalesprediction](https://www.kaggle.com/datasets/harlfoxem/housesalesprediction), cleaned in our [Day 2 repository](https://github.com/iaac-maai/2-day2-assignment) |
+| **Source** | [Kaggle: harlfoxem/housesalesprediction](https://www.kaggle.com/datasets/harlfoxem/housesalesprediction), cleaned in our [Day 2 repository](https://github.com/iaac-maai/2627-t1-aim1-g02-supervised-learning) |
 | **Our version** | [day3-group2-king-county-house-typologies](https://huggingface.co/datasets/iaac-maai/day3-group2-king-county-house-typologies) (CC BY 4.0): 20,555 houses with engineered features, `cluster`, `cluster_name` and map coordinates |
 | **Coverage** | Home sales in King County, Washington (which includes Seattle), May 2014 to May 2015 |
 | **Rows used** | 20,555 (one row = one house): 20,703 cleaned sales minus 148 repeat sales of the same house |
